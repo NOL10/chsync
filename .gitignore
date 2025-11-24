@@ -11,6 +11,9 @@ __pycache__/
 *.py[cod]
 *$py.class
 
+# Data directory (excluded due to large file sizes)
+data/
+
 # Logs
 logs
 *.log
