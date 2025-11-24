@@ -1,0 +1,5019 @@
+{
+  "per_sample": [
+    {
+      "sample_id": 0,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.006934682838618755,
+        "Stress": 0.9930652379989624
+      },
+      "confidence": 0.9930652379989624
+    },
+    {
+      "sample_id": 1,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9772741794586182,
+        "Stress": 0.022725814953446388
+      },
+      "confidence": 0.9772741794586182
+    },
+    {
+      "sample_id": 2,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.46641644835472107,
+        "Stress": 0.5335834622383118
+      },
+      "confidence": 0.5335834622383118
+    },
+    {
+      "sample_id": 3,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9982996582984924,
+        "Stress": 0.0017004028195515275
+      },
+      "confidence": 0.9982996582984924
+    },
+    {
+      "sample_id": 4,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.7459631562232971,
+        "Stress": 0.2540368139743805
+      },
+      "confidence": 0.7459631562232971
+    },
+    {
+      "sample_id": 5,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9042893052101135,
+        "Stress": 0.09571070969104767
+      },
+      "confidence": 0.9042893052101135
+    },
+    {
+      "sample_id": 6,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.8814390897750854,
+        "Stress": 0.11856088042259216
+      },
+      "confidence": 0.8814390897750854
+    },
+    {
+      "sample_id": 7,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.6913096308708191,
+        "Stress": 0.3086904287338257
+      },
+      "confidence": 0.6913096308708191
+    },
+    {
+      "sample_id": 8,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.42698824405670166,
+        "Stress": 0.5730117559432983
+      },
+      "confidence": 0.5730117559432983
+    },
+    {
+      "sample_id": 9,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.33952590823173523,
+        "Stress": 0.6604741215705872
+      },
+      "confidence": 0.6604741215705872
+    },
+    {
+      "sample_id": 10,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9988264441490173,
+        "Stress": 0.0011735080042853951
+      },
+      "confidence": 0.9988264441490173
+    },
+    {
+      "sample_id": 11,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.8664877414703369,
+        "Stress": 0.1335122436285019
+      },
+      "confidence": 0.8664877414703369
+    },
+    {
+      "sample_id": 12,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.005864325910806656,
+        "Stress": 0.9941356182098389
+      },
+      "confidence": 0.9941356182098389
+    },
+    {
+      "sample_id": 13,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.024696731939911842,
+        "Stress": 0.9753032922744751
+      },
+      "confidence": 0.9753032922744751
+    },
+    {
+      "sample_id": 14,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.4396924078464508,
+        "Stress": 0.5603075623512268
+      },
+      "confidence": 0.5603075623512268
+    },
+    {
+      "sample_id": 15,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.49757498502731323,
+        "Stress": 0.5024250149726868
+      },
+      "confidence": 0.5024250149726868
+    },
+    {
+      "sample_id": 16,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.7895645499229431,
+        "Stress": 0.2104353904724121
+      },
+      "confidence": 0.7895645499229431
+    },
+    {
+      "sample_id": 17,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9863226413726807,
+        "Stress": 0.013677392154932022
+      },
+      "confidence": 0.9863226413726807
+    },
+    {
+      "sample_id": 18,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.09256137907505035,
+        "Stress": 0.9074386358261108
+      },
+      "confidence": 0.9074386358261108
+    },
+    {
+      "sample_id": 19,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.04077443107962608,
+        "Stress": 0.959225594997406
+      },
+      "confidence": 0.959225594997406
+    },
+    {
+      "sample_id": 20,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5443042516708374,
+        "Stress": 0.4556957185268402
+      },
+      "confidence": 0.5443042516708374
+    },
+    {
+      "sample_id": 21,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.7206742167472839,
+        "Stress": 0.27932581305503845
+      },
+      "confidence": 0.7206742167472839
+    },
+    {
+      "sample_id": 22,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5399364829063416,
+        "Stress": 0.46006345748901367
+      },
+      "confidence": 0.5399364829063416
+    },
+    {
+      "sample_id": 23,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9981523156166077,
+        "Stress": 0.0018476933473721147
+      },
+      "confidence": 0.9981523156166077
+    },
+    {
+      "sample_id": 24,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9991689920425415,
+        "Stress": 0.0008309998083859682
+      },
+      "confidence": 0.9991689920425415
+    },
+    {
+      "sample_id": 25,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9981951117515564,
+        "Stress": 0.0018049293430522084
+      },
+      "confidence": 0.9981951117515564
+    },
+    {
+      "sample_id": 26,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5736732482910156,
+        "Stress": 0.4263267517089844
+      },
+      "confidence": 0.5736732482910156
+    },
+    {
+      "sample_id": 27,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.3206616938114166,
+        "Stress": 0.6793383359909058
+      },
+      "confidence": 0.6793383359909058
+    },
+    {
+      "sample_id": 28,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.01918846368789673,
+        "Stress": 0.9808114767074585
+      },
+      "confidence": 0.9808114767074585
+    },
+    {
+      "sample_id": 29,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.6429526209831238,
+        "Stress": 0.35704734921455383
+      },
+      "confidence": 0.6429526209831238
+    },
+    {
+      "sample_id": 30,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.0342320054769516,
+        "Stress": 0.965768039226532
+      },
+      "confidence": 0.965768039226532
+    },
+    {
+      "sample_id": 31,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.3833625018596649,
+        "Stress": 0.6166374683380127
+      },
+      "confidence": 0.6166374683380127
+    },
+    {
+      "sample_id": 32,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9202049970626831,
+        "Stress": 0.07979496568441391
+      },
+      "confidence": 0.9202049970626831
+    },
+    {
+      "sample_id": 33,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.6027660369873047,
+        "Stress": 0.3972340226173401
+      },
+      "confidence": 0.6027660369873047
+    },
+    {
+      "sample_id": 34,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.36165517568588257,
+        "Stress": 0.6383448243141174
+      },
+      "confidence": 0.6383448243141174
+    },
+    {
+      "sample_id": 35,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.006015160121023655,
+        "Stress": 0.9939848780632019
+      },
+      "confidence": 0.9939848780632019
+    },
+    {
+      "sample_id": 36,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.0486663393676281,
+        "Stress": 0.9513336420059204
+      },
+      "confidence": 0.9513336420059204
+    },
+    {
+      "sample_id": 37,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.850174605846405,
+        "Stress": 0.14982546865940094
+      },
+      "confidence": 0.850174605846405
+    },
+    {
+      "sample_id": 38,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.3778577744960785,
+        "Stress": 0.6221421957015991
+      },
+      "confidence": 0.6221421957015991
+    },
+    {
+      "sample_id": 39,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9927001595497131,
+        "Stress": 0.007299906574189663
+      },
+      "confidence": 0.9927001595497131
+    },
+    {
+      "sample_id": 40,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9992819428443909,
+        "Stress": 0.0007181023247539997
+      },
+      "confidence": 0.9992819428443909
+    },
+    {
+      "sample_id": 41,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.13158313930034637,
+        "Stress": 0.8684168457984924
+      },
+      "confidence": 0.8684168457984924
+    },
+    {
+      "sample_id": 42,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9698184728622437,
+        "Stress": 0.030181512236595154
+      },
+      "confidence": 0.9698184728622437
+    },
+    {
+      "sample_id": 43,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.36738067865371704,
+        "Stress": 0.632619321346283
+      },
+      "confidence": 0.632619321346283
+    },
+    {
+      "sample_id": 44,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5758071541786194,
+        "Stress": 0.4241928458213806
+      },
+      "confidence": 0.5758071541786194
+    },
+    {
+      "sample_id": 45,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.00796818919479847,
+        "Stress": 0.9920318126678467
+      },
+      "confidence": 0.9920318126678467
+    },
+    {
+      "sample_id": 46,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.7060508131980896,
+        "Stress": 0.2939491868019104
+      },
+      "confidence": 0.7060508131980896
+    },
+    {
+      "sample_id": 47,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9789419174194336,
+        "Stress": 0.0210580974817276
+      },
+      "confidence": 0.9789419174194336
+    },
+    {
+      "sample_id": 48,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9992499947547913,
+        "Stress": 0.0007499621715396643
+      },
+      "confidence": 0.9992499947547913
+    },
+    {
+      "sample_id": 49,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9834116101264954,
+        "Stress": 0.0165883619338274
+      },
+      "confidence": 0.9834116101264954
+    },
+    {
+      "sample_id": 50,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5591283440589905,
+        "Stress": 0.4408716857433319
+      },
+      "confidence": 0.5591283440589905
+    },
+    {
+      "sample_id": 51,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.35080215334892273,
+        "Stress": 0.6491978168487549
+      },
+      "confidence": 0.6491978168487549
+    },
+    {
+      "sample_id": 52,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.046554744243621826,
+        "Stress": 0.9534452557563782
+      },
+      "confidence": 0.9534452557563782
+    },
+    {
+      "sample_id": 53,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5738881826400757,
+        "Stress": 0.4261118173599243
+      },
+      "confidence": 0.5738881826400757
+    },
+    {
+      "sample_id": 54,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.7964524626731873,
+        "Stress": 0.20354747772216797
+      },
+      "confidence": 0.7964524626731873
+    },
+    {
+      "sample_id": 55,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.4427320659160614,
+        "Stress": 0.5572679042816162
+      },
+      "confidence": 0.5572679042816162
+    },
+    {
+      "sample_id": 56,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.2735648453235626,
+        "Stress": 0.7264352440834045
+      },
+      "confidence": 0.7264352440834045
+    },
+    {
+      "sample_id": 57,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.6576495170593262,
+        "Stress": 0.3423505127429962
+      },
+      "confidence": 0.6576495170593262
+    },
+    {
+      "sample_id": 58,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.02370734140276909,
+        "Stress": 0.976292610168457
+      },
+      "confidence": 0.976292610168457
+    },
+    {
+      "sample_id": 59,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9842939972877502,
+        "Stress": 0.015706084668636322
+      },
+      "confidence": 0.9842939972877502
+    },
+    {
+      "sample_id": 60,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.43694639205932617,
+        "Stress": 0.5630536079406738
+      },
+      "confidence": 0.5630536079406738
+    },
+    {
+      "sample_id": 61,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.3046624958515167,
+        "Stress": 0.6953375339508057
+      },
+      "confidence": 0.6953375339508057
+    },
+    {
+      "sample_id": 62,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9984833598136902,
+        "Stress": 0.0015166699886322021
+      },
+      "confidence": 0.9984833598136902
+    },
+    {
+      "sample_id": 63,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.012769547291100025,
+        "Stress": 0.9872304797172546
+      },
+      "confidence": 0.9872304797172546
+    },
+    {
+      "sample_id": 64,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9980844259262085,
+        "Stress": 0.0019155873451381922
+      },
+      "confidence": 0.9980844259262085
+    },
+    {
+      "sample_id": 65,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.2546587586402893,
+        "Stress": 0.7453411817550659
+      },
+      "confidence": 0.7453411817550659
+    },
+    {
+      "sample_id": 66,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.16517026722431183,
+        "Stress": 0.8348297476768494
+      },
+      "confidence": 0.8348297476768494
+    },
+    {
+      "sample_id": 67,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.8069897294044495,
+        "Stress": 0.19301028549671173
+      },
+      "confidence": 0.8069897294044495
+    },
+    {
+      "sample_id": 68,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5117170214653015,
+        "Stress": 0.4882830083370209
+      },
+      "confidence": 0.5117170214653015
+    },
+    {
+      "sample_id": 69,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9244259595870972,
+        "Stress": 0.07557403296232224
+      },
+      "confidence": 0.9244259595870972
+    },
+    {
+      "sample_id": 70,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9998347759246826,
+        "Stress": 0.00016516997129656374
+      },
+      "confidence": 0.9998347759246826
+    },
+    {
+      "sample_id": 71,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.43006354570388794,
+        "Stress": 0.5699365139007568
+      },
+      "confidence": 0.5699365139007568
+    },
+    {
+      "sample_id": 72,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9990915060043335,
+        "Stress": 0.0009084472549147904
+      },
+      "confidence": 0.9990915060043335
+    },
+    {
+      "sample_id": 73,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5187644958496094,
+        "Stress": 0.48123547434806824
+      },
+      "confidence": 0.5187644958496094
+    },
+    {
+      "sample_id": 74,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.03097604587674141,
+        "Stress": 0.9690240025520325
+      },
+      "confidence": 0.9690240025520325
+    },
+    {
+      "sample_id": 75,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.47353240847587585,
+        "Stress": 0.5264676213264465
+      },
+      "confidence": 0.5264676213264465
+    },
+    {
+      "sample_id": 76,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.309621661901474,
+        "Stress": 0.6903783082962036
+      },
+      "confidence": 0.6903783082962036
+    },
+    {
+      "sample_id": 77,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.8878477811813354,
+        "Stress": 0.11215221881866455
+      },
+      "confidence": 0.8878477811813354
+    },
+    {
+      "sample_id": 78,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.03634759411215782,
+        "Stress": 0.9636524319648743
+      },
+      "confidence": 0.9636524319648743
+    },
+    {
+      "sample_id": 79,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.020474769175052643,
+        "Stress": 0.9795252084732056
+      },
+      "confidence": 0.9795252084732056
+    },
+    {
+      "sample_id": 80,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9993780851364136,
+        "Stress": 0.0006218839553184807
+      },
+      "confidence": 0.9993780851364136
+    },
+    {
+      "sample_id": 81,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9987910389900208,
+        "Stress": 0.0012090379605069757
+      },
+      "confidence": 0.9987910389900208
+    },
+    {
+      "sample_id": 82,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.0025098633486777544,
+        "Stress": 0.9974901676177979
+      },
+      "confidence": 0.9974901676177979
+    },
+    {
+      "sample_id": 83,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.4397628903388977,
+        "Stress": 0.5602371096611023
+      },
+      "confidence": 0.5602371096611023
+    },
+    {
+      "sample_id": 84,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.6830087304115295,
+        "Stress": 0.31699123978614807
+      },
+      "confidence": 0.6830087304115295
+    },
+    {
+      "sample_id": 85,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9603756070137024,
+        "Stress": 0.03962443023920059
+      },
+      "confidence": 0.9603756070137024
+    },
+    {
+      "sample_id": 86,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.1386708766222,
+        "Stress": 0.8613290786743164
+      },
+      "confidence": 0.8613290786743164
+    },
+    {
+      "sample_id": 87,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.8270914554595947,
+        "Stress": 0.17290851473808289
+      },
+      "confidence": 0.8270914554595947
+    },
+    {
+      "sample_id": 88,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.04199075326323509,
+        "Stress": 0.9580093026161194
+      },
+      "confidence": 0.9580093026161194
+    },
+    {
+      "sample_id": 89,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5031942129135132,
+        "Stress": 0.4968057870864868
+      },
+      "confidence": 0.5031942129135132
+    },
+    {
+      "sample_id": 90,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.8835546970367432,
+        "Stress": 0.11644534021615982
+      },
+      "confidence": 0.8835546970367432
+    },
+    {
+      "sample_id": 91,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.4763888418674469,
+        "Stress": 0.5236111879348755
+      },
+      "confidence": 0.5236111879348755
+    },
+    {
+      "sample_id": 92,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.3749329149723053,
+        "Stress": 0.6250671148300171
+      },
+      "confidence": 0.6250671148300171
+    },
+    {
+      "sample_id": 93,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5898136496543884,
+        "Stress": 0.4101863503456116
+      },
+      "confidence": 0.5898136496543884
+    },
+    {
+      "sample_id": 94,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.02793208323419094,
+        "Stress": 0.9720679521560669
+      },
+      "confidence": 0.9720679521560669
+    },
+    {
+      "sample_id": 95,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.02568000741302967,
+        "Stress": 0.9743200540542603
+      },
+      "confidence": 0.9743200540542603
+    },
+    {
+      "sample_id": 96,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.992591381072998,
+        "Stress": 0.0074086575768888
+      },
+      "confidence": 0.992591381072998
+    },
+    {
+      "sample_id": 97,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9995001554489136,
+        "Stress": 0.000499886809848249
+      },
+      "confidence": 0.9995001554489136
+    },
+    {
+      "sample_id": 98,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9640233516693115,
+        "Stress": 0.035976726561784744
+      },
+      "confidence": 0.9640233516693115
+    },
+    {
+      "sample_id": 99,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.34815841913223267,
+        "Stress": 0.6518415808677673
+      },
+      "confidence": 0.6518415808677673
+    },
+    {
+      "sample_id": 100,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.002838574117049575,
+        "Stress": 0.9971615076065063
+      },
+      "confidence": 0.9971615076065063
+    },
+    {
+      "sample_id": 101,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.1251196265220642,
+        "Stress": 0.874880313873291
+      },
+      "confidence": 0.874880313873291
+    },
+    {
+      "sample_id": 102,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.17126178741455078,
+        "Stress": 0.8287381529808044
+      },
+      "confidence": 0.8287381529808044
+    },
+    {
+      "sample_id": 103,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9996534585952759,
+        "Stress": 0.0003465309855528176
+      },
+      "confidence": 0.9996534585952759
+    },
+    {
+      "sample_id": 104,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.998608410358429,
+        "Stress": 0.0013915672898292542
+      },
+      "confidence": 0.998608410358429
+    },
+    {
+      "sample_id": 105,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.998502254486084,
+        "Stress": 0.0014977289829403162
+      },
+      "confidence": 0.998502254486084
+    },
+    {
+      "sample_id": 106,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9981897473335266,
+        "Stress": 0.0018102455651387572
+      },
+      "confidence": 0.9981897473335266
+    },
+    {
+      "sample_id": 107,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9988186955451965,
+        "Stress": 0.0011812695302069187
+      },
+      "confidence": 0.9988186955451965
+    },
+    {
+      "sample_id": 108,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.3073275685310364,
+        "Stress": 0.6926724314689636
+      },
+      "confidence": 0.6926724314689636
+    },
+    {
+      "sample_id": 109,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9954902529716492,
+        "Stress": 0.004509786609560251
+      },
+      "confidence": 0.9954902529716492
+    },
+    {
+      "sample_id": 110,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.6091429591178894,
+        "Stress": 0.390857070684433
+      },
+      "confidence": 0.6091429591178894
+    },
+    {
+      "sample_id": 111,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9884896874427795,
+        "Stress": 0.011510341428220272
+      },
+      "confidence": 0.9884896874427795
+    },
+    {
+      "sample_id": 112,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.3778986632823944,
+        "Stress": 0.622101366519928
+      },
+      "confidence": 0.622101366519928
+    },
+    {
+      "sample_id": 113,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9850161075592041,
+        "Stress": 0.014983847737312317
+      },
+      "confidence": 0.9850161075592041
+    },
+    {
+      "sample_id": 114,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.7816691398620605,
+        "Stress": 0.21833086013793945
+      },
+      "confidence": 0.7816691398620605
+    },
+    {
+      "sample_id": 115,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.6972933411598206,
+        "Stress": 0.3027067184448242
+      },
+      "confidence": 0.6972933411598206
+    },
+    {
+      "sample_id": 116,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.014787067659199238,
+        "Stress": 0.9852129220962524
+      },
+      "confidence": 0.9852129220962524
+    },
+    {
+      "sample_id": 117,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.6068816781044006,
+        "Stress": 0.39311832189559937
+      },
+      "confidence": 0.6068816781044006
+    },
+    {
+      "sample_id": 118,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9993626475334167,
+        "Stress": 0.0006374178337864578
+      },
+      "confidence": 0.9993626475334167
+    },
+    {
+      "sample_id": 119,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.01699814945459366,
+        "Stress": 0.9830018877983093
+      },
+      "confidence": 0.9830018877983093
+    },
+    {
+      "sample_id": 120,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9985299110412598,
+        "Stress": 0.001470097224228084
+      },
+      "confidence": 0.9985299110412598
+    },
+    {
+      "sample_id": 121,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.6083338260650635,
+        "Stress": 0.3916661739349365
+      },
+      "confidence": 0.6083338260650635
+    },
+    {
+      "sample_id": 122,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.7884617447853088,
+        "Stress": 0.2115381956100464
+      },
+      "confidence": 0.7884617447853088
+    },
+    {
+      "sample_id": 123,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.3705516755580902,
+        "Stress": 0.6294482946395874
+      },
+      "confidence": 0.6294482946395874
+    },
+    {
+      "sample_id": 124,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.49816465377807617,
+        "Stress": 0.5018354058265686
+      },
+      "confidence": 0.5018354058265686
+    },
+    {
+      "sample_id": 125,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9986261129379272,
+        "Stress": 0.0013738672714680433
+      },
+      "confidence": 0.9986261129379272
+    },
+    {
+      "sample_id": 126,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.990009605884552,
+        "Stress": 0.009990425780415535
+      },
+      "confidence": 0.990009605884552
+    },
+    {
+      "sample_id": 127,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9737480878829956,
+        "Stress": 0.02625192329287529
+      },
+      "confidence": 0.9737480878829956
+    },
+    {
+      "sample_id": 128,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.2759137749671936,
+        "Stress": 0.7240861654281616
+      },
+      "confidence": 0.7240861654281616
+    },
+    {
+      "sample_id": 129,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9093085527420044,
+        "Stress": 0.09069143235683441
+      },
+      "confidence": 0.9093085527420044
+    },
+    {
+      "sample_id": 130,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9947933554649353,
+        "Stress": 0.005206632893532515
+      },
+      "confidence": 0.9947933554649353
+    },
+    {
+      "sample_id": 131,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.18589188158512115,
+        "Stress": 0.8141081929206848
+      },
+      "confidence": 0.8141081929206848
+    },
+    {
+      "sample_id": 132,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9923291802406311,
+        "Stress": 0.007670780178159475
+      },
+      "confidence": 0.9923291802406311
+    },
+    {
+      "sample_id": 133,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.6581154465675354,
+        "Stress": 0.3418845534324646
+      },
+      "confidence": 0.6581154465675354
+    },
+    {
+      "sample_id": 134,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.007627819664776325,
+        "Stress": 0.9923721551895142
+      },
+      "confidence": 0.9923721551895142
+    },
+    {
+      "sample_id": 135,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9979199767112732,
+        "Stress": 0.0020800908096134663
+      },
+      "confidence": 0.9979199767112732
+    },
+    {
+      "sample_id": 136,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5146371126174927,
+        "Stress": 0.4853628873825073
+      },
+      "confidence": 0.5146371126174927
+    },
+    {
+      "sample_id": 137,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.20174361765384674,
+        "Stress": 0.7982563972473145
+      },
+      "confidence": 0.7982563972473145
+    },
+    {
+      "sample_id": 138,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9995902180671692,
+        "Stress": 0.00040975489537231624
+      },
+      "confidence": 0.9995902180671692
+    },
+    {
+      "sample_id": 139,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.6963134407997131,
+        "Stress": 0.30368655920028687
+      },
+      "confidence": 0.6963134407997131
+    },
+    {
+      "sample_id": 140,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.978457510471344,
+        "Stress": 0.021542510017752647
+      },
+      "confidence": 0.978457510471344
+    },
+    {
+      "sample_id": 141,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9989299178123474,
+        "Stress": 0.001070012804120779
+      },
+      "confidence": 0.9989299178123474
+    },
+    {
+      "sample_id": 142,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.34705623984336853,
+        "Stress": 0.6529436707496643
+      },
+      "confidence": 0.6529436707496643
+    },
+    {
+      "sample_id": 143,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.01801469177007675,
+        "Stress": 0.9819853901863098
+      },
+      "confidence": 0.9819853901863098
+    },
+    {
+      "sample_id": 144,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.6186842322349548,
+        "Stress": 0.38131585717201233
+      },
+      "confidence": 0.6186842322349548
+    },
+    {
+      "sample_id": 145,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.6127617359161377,
+        "Stress": 0.38723817467689514
+      },
+      "confidence": 0.6127617359161377
+    },
+    {
+      "sample_id": 146,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.13147616386413574,
+        "Stress": 0.8685238361358643
+      },
+      "confidence": 0.8685238361358643
+    },
+    {
+      "sample_id": 147,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5045377016067505,
+        "Stress": 0.4954623579978943
+      },
+      "confidence": 0.5045377016067505
+    },
+    {
+      "sample_id": 148,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5037116408348083,
+        "Stress": 0.49628838896751404
+      },
+      "confidence": 0.5037116408348083
+    },
+    {
+      "sample_id": 149,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.4180072247982025,
+        "Stress": 0.5819927453994751
+      },
+      "confidence": 0.5819927453994751
+    },
+    {
+      "sample_id": 150,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5281599164009094,
+        "Stress": 0.4718400239944458
+      },
+      "confidence": 0.5281599164009094
+    },
+    {
+      "sample_id": 151,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9962016940116882,
+        "Stress": 0.003798296907916665
+      },
+      "confidence": 0.9962016940116882
+    },
+    {
+      "sample_id": 152,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.1264292597770691,
+        "Stress": 0.8735707402229309
+      },
+      "confidence": 0.8735707402229309
+    },
+    {
+      "sample_id": 153,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.1793237030506134,
+        "Stress": 0.820676326751709
+      },
+      "confidence": 0.820676326751709
+    },
+    {
+      "sample_id": 154,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9969565868377686,
+        "Stress": 0.003043479984626174
+      },
+      "confidence": 0.9969565868377686
+    },
+    {
+      "sample_id": 155,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.34025999903678894,
+        "Stress": 0.6597400307655334
+      },
+      "confidence": 0.6597400307655334
+    },
+    {
+      "sample_id": 156,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.06852440536022186,
+        "Stress": 0.9314755797386169
+      },
+      "confidence": 0.9314755797386169
+    },
+    {
+      "sample_id": 157,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.011798055842518806,
+        "Stress": 0.988201916217804
+      },
+      "confidence": 0.988201916217804
+    },
+    {
+      "sample_id": 158,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.998738706111908,
+        "Stress": 0.0012613162398338318
+      },
+      "confidence": 0.998738706111908
+    },
+    {
+      "sample_id": 159,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.3406940996646881,
+        "Stress": 0.6593059301376343
+      },
+      "confidence": 0.6593059301376343
+    },
+    {
+      "sample_id": 160,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9985068440437317,
+        "Stress": 0.0014931578189134598
+      },
+      "confidence": 0.9985068440437317
+    },
+    {
+      "sample_id": 161,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.2821325957775116,
+        "Stress": 0.7178674340248108
+      },
+      "confidence": 0.7178674340248108
+    },
+    {
+      "sample_id": 162,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9107738733291626,
+        "Stress": 0.0892261415719986
+      },
+      "confidence": 0.9107738733291626
+    },
+    {
+      "sample_id": 163,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9993013143539429,
+        "Stress": 0.000698692339938134
+      },
+      "confidence": 0.9993013143539429
+    },
+    {
+      "sample_id": 164,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.013192407786846161,
+        "Stress": 0.986807644367218
+      },
+      "confidence": 0.986807644367218
+    },
+    {
+      "sample_id": 165,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.20799319446086884,
+        "Stress": 0.79200679063797
+      },
+      "confidence": 0.79200679063797
+    },
+    {
+      "sample_id": 166,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9987892508506775,
+        "Stress": 0.0012107273796573281
+      },
+      "confidence": 0.9987892508506775
+    },
+    {
+      "sample_id": 167,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9756659269332886,
+        "Stress": 0.024334095418453217
+      },
+      "confidence": 0.9756659269332886
+    },
+    {
+      "sample_id": 168,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9621451497077942,
+        "Stress": 0.03785478696227074
+      },
+      "confidence": 0.9621451497077942
+    },
+    {
+      "sample_id": 169,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.40329593420028687,
+        "Stress": 0.5967040657997131
+      },
+      "confidence": 0.5967040657997131
+    },
+    {
+      "sample_id": 170,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.7824255228042603,
+        "Stress": 0.21757444739341736
+      },
+      "confidence": 0.7824255228042603
+    },
+    {
+      "sample_id": 171,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.2659807503223419,
+        "Stress": 0.7340192794799805
+      },
+      "confidence": 0.7340192794799805
+    },
+    {
+      "sample_id": 172,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.09651560336351395,
+        "Stress": 0.9034844040870667
+      },
+      "confidence": 0.9034844040870667
+    },
+    {
+      "sample_id": 173,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.3714471757411957,
+        "Stress": 0.6285527944564819
+      },
+      "confidence": 0.6285527944564819
+    },
+    {
+      "sample_id": 174,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.09305406361818314,
+        "Stress": 0.9069459438323975
+      },
+      "confidence": 0.9069459438323975
+    },
+    {
+      "sample_id": 175,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.06778467446565628,
+        "Stress": 0.9322153925895691
+      },
+      "confidence": 0.9322153925895691
+    },
+    {
+      "sample_id": 176,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5852566957473755,
+        "Stress": 0.4147433340549469
+      },
+      "confidence": 0.5852566957473755
+    },
+    {
+      "sample_id": 177,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9992873072624207,
+        "Stress": 0.0007127764401957393
+      },
+      "confidence": 0.9992873072624207
+    },
+    {
+      "sample_id": 178,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.2822246253490448,
+        "Stress": 0.7177754044532776
+      },
+      "confidence": 0.7177754044532776
+    },
+    {
+      "sample_id": 179,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9428040981292725,
+        "Stress": 0.057195886969566345
+      },
+      "confidence": 0.9428040981292725
+    },
+    {
+      "sample_id": 180,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.05299478769302368,
+        "Stress": 0.9470052123069763
+      },
+      "confidence": 0.9470052123069763
+    },
+    {
+      "sample_id": 181,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.39130687713623047,
+        "Stress": 0.6086931228637695
+      },
+      "confidence": 0.6086931228637695
+    },
+    {
+      "sample_id": 182,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.14063167572021484,
+        "Stress": 0.8593683242797852
+      },
+      "confidence": 0.8593683242797852
+    },
+    {
+      "sample_id": 183,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.08145672082901001,
+        "Stress": 0.9185432195663452
+      },
+      "confidence": 0.9185432195663452
+    },
+    {
+      "sample_id": 184,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9141814112663269,
+        "Stress": 0.08581855893135071
+      },
+      "confidence": 0.9141814112663269
+    },
+    {
+      "sample_id": 185,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.8044180870056152,
+        "Stress": 0.19558188319206238
+      },
+      "confidence": 0.8044180870056152
+    },
+    {
+      "sample_id": 186,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.8276415467262268,
+        "Stress": 0.1723584532737732
+      },
+      "confidence": 0.8276415467262268
+    },
+    {
+      "sample_id": 187,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9995891451835632,
+        "Stress": 0.00041083130054175854
+      },
+      "confidence": 0.9995891451835632
+    },
+    {
+      "sample_id": 188,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.022122187539935112,
+        "Stress": 0.9778777360916138
+      },
+      "confidence": 0.9778777360916138
+    },
+    {
+      "sample_id": 189,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.999096155166626,
+        "Stress": 0.0009039161377586424
+      },
+      "confidence": 0.999096155166626
+    },
+    {
+      "sample_id": 190,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9990220069885254,
+        "Stress": 0.0009779715910553932
+      },
+      "confidence": 0.9990220069885254
+    },
+    {
+      "sample_id": 191,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9847257733345032,
+        "Stress": 0.015274233184754848
+      },
+      "confidence": 0.9847257733345032
+    },
+    {
+      "sample_id": 192,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9962467551231384,
+        "Stress": 0.0037532844580709934
+      },
+      "confidence": 0.9962467551231384
+    },
+    {
+      "sample_id": 193,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.2955712378025055,
+        "Stress": 0.7044287323951721
+      },
+      "confidence": 0.7044287323951721
+    },
+    {
+      "sample_id": 194,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.14237640798091888,
+        "Stress": 0.8576236367225647
+      },
+      "confidence": 0.8576236367225647
+    },
+    {
+      "sample_id": 195,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9986887574195862,
+        "Stress": 0.00131126306951046
+      },
+      "confidence": 0.9986887574195862
+    },
+    {
+      "sample_id": 196,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.654902994632721,
+        "Stress": 0.34509703516960144
+      },
+      "confidence": 0.654902994632721
+    },
+    {
+      "sample_id": 197,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.011030266061425209,
+        "Stress": 0.9889696836471558
+      },
+      "confidence": 0.9889696836471558
+    },
+    {
+      "sample_id": 198,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.999117910861969,
+        "Stress": 0.0008821249939501286
+      },
+      "confidence": 0.999117910861969
+    },
+    {
+      "sample_id": 199,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9982119798660278,
+        "Stress": 0.001788042252883315
+      },
+      "confidence": 0.9982119798660278
+    },
+    {
+      "sample_id": 200,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.23589567840099335,
+        "Stress": 0.7641043663024902
+      },
+      "confidence": 0.7641043663024902
+    },
+    {
+      "sample_id": 201,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.2903077006340027,
+        "Stress": 0.7096922397613525
+      },
+      "confidence": 0.7096922397613525
+    },
+    {
+      "sample_id": 202,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9993529915809631,
+        "Stress": 0.0006469689542427659
+      },
+      "confidence": 0.9993529915809631
+    },
+    {
+      "sample_id": 203,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9508350491523743,
+        "Stress": 0.04916499927639961
+      },
+      "confidence": 0.9508350491523743
+    },
+    {
+      "sample_id": 204,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9933962225914001,
+        "Stress": 0.006603808607906103
+      },
+      "confidence": 0.9933962225914001
+    },
+    {
+      "sample_id": 205,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5648214817047119,
+        "Stress": 0.4351785480976105
+      },
+      "confidence": 0.5648214817047119
+    },
+    {
+      "sample_id": 206,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.013062759302556515,
+        "Stress": 0.9869372248649597
+      },
+      "confidence": 0.9869372248649597
+    },
+    {
+      "sample_id": 207,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9990567564964294,
+        "Stress": 0.0009432354127056897
+      },
+      "confidence": 0.9990567564964294
+    },
+    {
+      "sample_id": 208,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9954049587249756,
+        "Stress": 0.004595045465976
+      },
+      "confidence": 0.9954049587249756
+    },
+    {
+      "sample_id": 209,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.8914380669593811,
+        "Stress": 0.10856194794178009
+      },
+      "confidence": 0.8914380669593811
+    },
+    {
+      "sample_id": 210,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.1900855153799057,
+        "Stress": 0.8099144697189331
+      },
+      "confidence": 0.8099144697189331
+    },
+    {
+      "sample_id": 211,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.994862973690033,
+        "Stress": 0.005137051921337843
+      },
+      "confidence": 0.994862973690033
+    },
+    {
+      "sample_id": 212,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9994465708732605,
+        "Stress": 0.0005533917574211955
+      },
+      "confidence": 0.9994465708732605
+    },
+    {
+      "sample_id": 213,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9927814602851868,
+        "Stress": 0.007218582555651665
+      },
+      "confidence": 0.9927814602851868
+    },
+    {
+      "sample_id": 214,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.03577804192900658,
+        "Stress": 0.9642220139503479
+      },
+      "confidence": 0.9642220139503479
+    },
+    {
+      "sample_id": 215,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9629641771316528,
+        "Stress": 0.037035852670669556
+      },
+      "confidence": 0.9629641771316528
+    },
+    {
+      "sample_id": 216,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9551206827163696,
+        "Stress": 0.04487936198711395
+      },
+      "confidence": 0.9551206827163696
+    },
+    {
+      "sample_id": 217,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.014293551445007324,
+        "Stress": 0.9857063889503479
+      },
+      "confidence": 0.9857063889503479
+    },
+    {
+      "sample_id": 218,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9985547661781311,
+        "Stress": 0.0014452739851549268
+      },
+      "confidence": 0.9985547661781311
+    },
+    {
+      "sample_id": 219,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9993740916252136,
+        "Stress": 0.000625919084995985
+      },
+      "confidence": 0.9993740916252136
+    },
+    {
+      "sample_id": 220,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.3889257311820984,
+        "Stress": 0.6110743284225464
+      },
+      "confidence": 0.6110743284225464
+    },
+    {
+      "sample_id": 221,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.8902987241744995,
+        "Stress": 0.10970130562782288
+      },
+      "confidence": 0.8902987241744995
+    },
+    {
+      "sample_id": 222,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.8298308849334717,
+        "Stress": 0.17016905546188354
+      },
+      "confidence": 0.8298308849334717
+    },
+    {
+      "sample_id": 223,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9992161989212036,
+        "Stress": 0.0007837848970666528
+      },
+      "confidence": 0.9992161989212036
+    },
+    {
+      "sample_id": 224,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.02414436638355255,
+        "Stress": 0.9758555889129639
+      },
+      "confidence": 0.9758555889129639
+    },
+    {
+      "sample_id": 225,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.25483232736587524,
+        "Stress": 0.7451676726341248
+      },
+      "confidence": 0.7451676726341248
+    },
+    {
+      "sample_id": 226,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.6962624192237854,
+        "Stress": 0.3037375807762146
+      },
+      "confidence": 0.6962624192237854
+    },
+    {
+      "sample_id": 227,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.38527390360832214,
+        "Stress": 0.6147260665893555
+      },
+      "confidence": 0.6147260665893555
+    },
+    {
+      "sample_id": 228,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9943085312843323,
+        "Stress": 0.0056914519518613815
+      },
+      "confidence": 0.9943085312843323
+    },
+    {
+      "sample_id": 229,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9983643889427185,
+        "Stress": 0.0016355740372091532
+      },
+      "confidence": 0.9983643889427185
+    },
+    {
+      "sample_id": 230,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.015807706862688065,
+        "Stress": 0.9841923713684082
+      },
+      "confidence": 0.9841923713684082
+    },
+    {
+      "sample_id": 231,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.636803150177002,
+        "Stress": 0.36319687962532043
+      },
+      "confidence": 0.636803150177002
+    },
+    {
+      "sample_id": 232,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.439169704914093,
+        "Stress": 0.5608302354812622
+      },
+      "confidence": 0.5608302354812622
+    },
+    {
+      "sample_id": 233,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.6647900342941284,
+        "Stress": 0.3352099359035492
+      },
+      "confidence": 0.6647900342941284
+    },
+    {
+      "sample_id": 234,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.999065101146698,
+        "Stress": 0.0009348618914373219
+      },
+      "confidence": 0.999065101146698
+    },
+    {
+      "sample_id": 235,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.15738199651241302,
+        "Stress": 0.8426180481910706
+      },
+      "confidence": 0.8426180481910706
+    },
+    {
+      "sample_id": 236,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9951677322387695,
+        "Stress": 0.004832294303923845
+      },
+      "confidence": 0.9951677322387695
+    },
+    {
+      "sample_id": 237,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.946708083152771,
+        "Stress": 0.0532919317483902
+      },
+      "confidence": 0.946708083152771
+    },
+    {
+      "sample_id": 238,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9997265934944153,
+        "Stress": 0.00027343269903212786
+      },
+      "confidence": 0.9997265934944153
+    },
+    {
+      "sample_id": 239,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9963710308074951,
+        "Stress": 0.003628952195867896
+      },
+      "confidence": 0.9963710308074951
+    },
+    {
+      "sample_id": 240,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.09925954788923264,
+        "Stress": 0.9007405042648315
+      },
+      "confidence": 0.9007405042648315
+    },
+    {
+      "sample_id": 241,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.30388933420181274,
+        "Stress": 0.696110725402832
+      },
+      "confidence": 0.696110725402832
+    },
+    {
+      "sample_id": 242,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9952763319015503,
+        "Stress": 0.004723663907498121
+      },
+      "confidence": 0.9952763319015503
+    },
+    {
+      "sample_id": 243,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9984170198440552,
+        "Stress": 0.00158294930588454
+      },
+      "confidence": 0.9984170198440552
+    },
+    {
+      "sample_id": 244,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.016305577009916306,
+        "Stress": 0.9836944937705994
+      },
+      "confidence": 0.9836944937705994
+    },
+    {
+      "sample_id": 245,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5633217692375183,
+        "Stress": 0.43667829036712646
+      },
+      "confidence": 0.5633217692375183
+    },
+    {
+      "sample_id": 246,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9916967153549194,
+        "Stress": 0.008303314447402954
+      },
+      "confidence": 0.9916967153549194
+    },
+    {
+      "sample_id": 247,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.14538750052452087,
+        "Stress": 0.8546125292778015
+      },
+      "confidence": 0.8546125292778015
+    },
+    {
+      "sample_id": 248,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9150132536888123,
+        "Stress": 0.08498673141002655
+      },
+      "confidence": 0.9150132536888123
+    },
+    {
+      "sample_id": 249,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.6037144660949707,
+        "Stress": 0.3962855637073517
+      },
+      "confidence": 0.6037144660949707
+    },
+    {
+      "sample_id": 250,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.4482002854347229,
+        "Stress": 0.5517997145652771
+      },
+      "confidence": 0.5517997145652771
+    },
+    {
+      "sample_id": 251,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.6946169137954712,
+        "Stress": 0.3053830564022064
+      },
+      "confidence": 0.6946169137954712
+    },
+    {
+      "sample_id": 252,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.24044901132583618,
+        "Stress": 0.7595509886741638
+      },
+      "confidence": 0.7595509886741638
+    },
+    {
+      "sample_id": 253,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.2712097764015198,
+        "Stress": 0.7287902235984802
+      },
+      "confidence": 0.7287902235984802
+    },
+    {
+      "sample_id": 254,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9994913339614868,
+        "Stress": 0.000508632103446871
+      },
+      "confidence": 0.9994913339614868
+    },
+    {
+      "sample_id": 255,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5022720098495483,
+        "Stress": 0.4977279007434845
+      },
+      "confidence": 0.5022720098495483
+    },
+    {
+      "sample_id": 256,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9980789422988892,
+        "Stress": 0.0019210120663046837
+      },
+      "confidence": 0.9980789422988892
+    },
+    {
+      "sample_id": 257,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9983938336372375,
+        "Stress": 0.0016062030335888267
+      },
+      "confidence": 0.9983938336372375
+    },
+    {
+      "sample_id": 258,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.02757888101041317,
+        "Stress": 0.9724211096763611
+      },
+      "confidence": 0.9724211096763611
+    },
+    {
+      "sample_id": 259,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9993624091148376,
+        "Stress": 0.0006376244127750397
+      },
+      "confidence": 0.9993624091148376
+    },
+    {
+      "sample_id": 260,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.019764253869652748,
+        "Stress": 0.9802358150482178
+      },
+      "confidence": 0.9802358150482178
+    },
+    {
+      "sample_id": 261,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.16800744831562042,
+        "Stress": 0.831992506980896
+      },
+      "confidence": 0.831992506980896
+    },
+    {
+      "sample_id": 262,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.3457702696323395,
+        "Stress": 0.6542297005653381
+      },
+      "confidence": 0.6542297005653381
+    },
+    {
+      "sample_id": 263,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9991797804832458,
+        "Stress": 0.0008201829041354358
+      },
+      "confidence": 0.9991797804832458
+    },
+    {
+      "sample_id": 264,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.03399717062711716,
+        "Stress": 0.9660028219223022
+      },
+      "confidence": 0.9660028219223022
+    },
+    {
+      "sample_id": 265,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5485334992408752,
+        "Stress": 0.45146650075912476
+      },
+      "confidence": 0.5485334992408752
+    },
+    {
+      "sample_id": 266,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9956654906272888,
+        "Stress": 0.004334515426307917
+      },
+      "confidence": 0.9956654906272888
+    },
+    {
+      "sample_id": 267,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5551852583885193,
+        "Stress": 0.4448147714138031
+      },
+      "confidence": 0.5551852583885193
+    },
+    {
+      "sample_id": 268,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9991934895515442,
+        "Stress": 0.0008064762223511934
+      },
+      "confidence": 0.9991934895515442
+    },
+    {
+      "sample_id": 269,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9974746108055115,
+        "Stress": 0.002525368006899953
+      },
+      "confidence": 0.9974746108055115
+    },
+    {
+      "sample_id": 270,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5261691808700562,
+        "Stress": 0.4738308787345886
+      },
+      "confidence": 0.5261691808700562
+    },
+    {
+      "sample_id": 271,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.19721969962120056,
+        "Stress": 0.8027803301811218
+      },
+      "confidence": 0.8027803301811218
+    },
+    {
+      "sample_id": 272,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5745388269424438,
+        "Stress": 0.4254612326622009
+      },
+      "confidence": 0.5745388269424438
+    },
+    {
+      "sample_id": 273,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.8224877119064331,
+        "Stress": 0.1775122880935669
+      },
+      "confidence": 0.8224877119064331
+    },
+    {
+      "sample_id": 274,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.6268252730369568,
+        "Stress": 0.3731748163700104
+      },
+      "confidence": 0.6268252730369568
+    },
+    {
+      "sample_id": 275,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9979727864265442,
+        "Stress": 0.002027195179834962
+      },
+      "confidence": 0.9979727864265442
+    },
+    {
+      "sample_id": 276,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.8469943404197693,
+        "Stress": 0.15300564467906952
+      },
+      "confidence": 0.8469943404197693
+    },
+    {
+      "sample_id": 277,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.8038106560707092,
+        "Stress": 0.19618932902812958
+      },
+      "confidence": 0.8038106560707092
+    },
+    {
+      "sample_id": 278,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.2519240081310272,
+        "Stress": 0.7480759620666504
+      },
+      "confidence": 0.7480759620666504
+    },
+    {
+      "sample_id": 279,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.01721411570906639,
+        "Stress": 0.9827858805656433
+      },
+      "confidence": 0.9827858805656433
+    },
+    {
+      "sample_id": 280,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.293528288602829,
+        "Stress": 0.7064716815948486
+      },
+      "confidence": 0.7064716815948486
+    },
+    {
+      "sample_id": 281,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.0797337144613266,
+        "Stress": 0.9202662706375122
+      },
+      "confidence": 0.9202662706375122
+    },
+    {
+      "sample_id": 282,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5729104280471802,
+        "Stress": 0.4270895719528198
+      },
+      "confidence": 0.5729104280471802
+    },
+    {
+      "sample_id": 283,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.99795001745224,
+        "Stress": 0.002050010720267892
+      },
+      "confidence": 0.99795001745224
+    },
+    {
+      "sample_id": 284,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.06135394796729088,
+        "Stress": 0.9386460185050964
+      },
+      "confidence": 0.9386460185050964
+    },
+    {
+      "sample_id": 285,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9991557598114014,
+        "Stress": 0.0008442029939033091
+      },
+      "confidence": 0.9991557598114014
+    },
+    {
+      "sample_id": 286,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9997058510780334,
+        "Stress": 0.0002941708080470562
+      },
+      "confidence": 0.9997058510780334
+    },
+    {
+      "sample_id": 287,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.8897542357444763,
+        "Stress": 0.11024583876132965
+      },
+      "confidence": 0.8897542357444763
+    },
+    {
+      "sample_id": 288,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.08457179367542267,
+        "Stress": 0.9154282212257385
+      },
+      "confidence": 0.9154282212257385
+    },
+    {
+      "sample_id": 289,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9815772175788879,
+        "Stress": 0.01842283457517624
+      },
+      "confidence": 0.9815772175788879
+    },
+    {
+      "sample_id": 290,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9084246754646301,
+        "Stress": 0.09157533943653107
+      },
+      "confidence": 0.9084246754646301
+    },
+    {
+      "sample_id": 291,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.26111704111099243,
+        "Stress": 0.7388829588890076
+      },
+      "confidence": 0.7388829588890076
+    },
+    {
+      "sample_id": 292,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.06206037476658821,
+        "Stress": 0.9379395842552185
+      },
+      "confidence": 0.9379395842552185
+    },
+    {
+      "sample_id": 293,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.09536544233560562,
+        "Stress": 0.9046345353126526
+      },
+      "confidence": 0.9046345353126526
+    },
+    {
+      "sample_id": 294,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.998792290687561,
+        "Stress": 0.001207724679261446
+      },
+      "confidence": 0.998792290687561
+    },
+    {
+      "sample_id": 295,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.1730566769838333,
+        "Stress": 0.8269432783126831
+      },
+      "confidence": 0.8269432783126831
+    },
+    {
+      "sample_id": 296,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.15882733464241028,
+        "Stress": 0.8411726951599121
+      },
+      "confidence": 0.8411726951599121
+    },
+    {
+      "sample_id": 297,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9984317421913147,
+        "Stress": 0.0015682874945923686
+      },
+      "confidence": 0.9984317421913147
+    },
+    {
+      "sample_id": 298,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9790873527526855,
+        "Stress": 0.020912617444992065
+      },
+      "confidence": 0.9790873527526855
+    },
+    {
+      "sample_id": 299,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9975143671035767,
+        "Stress": 0.0024856238160282373
+      },
+      "confidence": 0.9975143671035767
+    },
+    {
+      "sample_id": 300,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.997531533241272,
+        "Stress": 0.0024683948140591383
+      },
+      "confidence": 0.997531533241272
+    },
+    {
+      "sample_id": 301,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.31106671690940857,
+        "Stress": 0.6889331936836243
+      },
+      "confidence": 0.6889331936836243
+    },
+    {
+      "sample_id": 302,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.012837447226047516,
+        "Stress": 0.9871625304222107
+      },
+      "confidence": 0.9871625304222107
+    },
+    {
+      "sample_id": 303,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9408166408538818,
+        "Stress": 0.059183359146118164
+      },
+      "confidence": 0.9408166408538818
+    },
+    {
+      "sample_id": 304,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9848265647888184,
+        "Stress": 0.015173378400504589
+      },
+      "confidence": 0.9848265647888184
+    },
+    {
+      "sample_id": 305,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9964344501495361,
+        "Stress": 0.00356556405313313
+      },
+      "confidence": 0.9964344501495361
+    },
+    {
+      "sample_id": 306,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5820325613021851,
+        "Stress": 0.41796743869781494
+      },
+      "confidence": 0.5820325613021851
+    },
+    {
+      "sample_id": 307,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9979281425476074,
+        "Stress": 0.0020718835294246674
+      },
+      "confidence": 0.9979281425476074
+    },
+    {
+      "sample_id": 308,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9931439161300659,
+        "Stress": 0.006856088526546955
+      },
+      "confidence": 0.9931439161300659
+    },
+    {
+      "sample_id": 309,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.023891374468803406,
+        "Stress": 0.9761086106300354
+      },
+      "confidence": 0.9761086106300354
+    },
+    {
+      "sample_id": 310,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9393225908279419,
+        "Stress": 0.0606774240732193
+      },
+      "confidence": 0.9393225908279419
+    },
+    {
+      "sample_id": 311,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9903445839881897,
+        "Stress": 0.009655358269810677
+      },
+      "confidence": 0.9903445839881897
+    },
+    {
+      "sample_id": 312,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.597774863243103,
+        "Stress": 0.40222519636154175
+      },
+      "confidence": 0.597774863243103
+    },
+    {
+      "sample_id": 313,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9984132051467896,
+        "Stress": 0.0015868187183514237
+      },
+      "confidence": 0.9984132051467896
+    },
+    {
+      "sample_id": 314,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9984503984451294,
+        "Stress": 0.0015495242550969124
+      },
+      "confidence": 0.9984503984451294
+    },
+    {
+      "sample_id": 315,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.8185812830924988,
+        "Stress": 0.181418776512146
+      },
+      "confidence": 0.8185812830924988
+    },
+    {
+      "sample_id": 316,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.4200325608253479,
+        "Stress": 0.5799673795700073
+      },
+      "confidence": 0.5799673795700073
+    },
+    {
+      "sample_id": 317,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5806325078010559,
+        "Stress": 0.4193674623966217
+      },
+      "confidence": 0.5806325078010559
+    },
+    {
+      "sample_id": 318,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9926550388336182,
+        "Stress": 0.007345027290284634
+      },
+      "confidence": 0.9926550388336182
+    },
+    {
+      "sample_id": 319,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.36504289507865906,
+        "Stress": 0.6349571347236633
+      },
+      "confidence": 0.6349571347236633
+    },
+    {
+      "sample_id": 320,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.4624028205871582,
+        "Stress": 0.5375971794128418
+      },
+      "confidence": 0.5375971794128418
+    },
+    {
+      "sample_id": 321,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.16155990958213806,
+        "Stress": 0.8384400606155396
+      },
+      "confidence": 0.8384400606155396
+    },
+    {
+      "sample_id": 322,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9984627962112427,
+        "Stress": 0.0015372774796560407
+      },
+      "confidence": 0.9984627962112427
+    },
+    {
+      "sample_id": 323,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.08483453094959259,
+        "Stress": 0.9151654839515686
+      },
+      "confidence": 0.9151654839515686
+    },
+    {
+      "sample_id": 324,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9991311430931091,
+        "Stress": 0.0008688440429978073
+      },
+      "confidence": 0.9991311430931091
+    },
+    {
+      "sample_id": 325,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.3884812593460083,
+        "Stress": 0.6115188002586365
+      },
+      "confidence": 0.6115188002586365
+    },
+    {
+      "sample_id": 326,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9988502264022827,
+        "Stress": 0.0011498027015477419
+      },
+      "confidence": 0.9988502264022827
+    },
+    {
+      "sample_id": 327,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.28885963559150696,
+        "Stress": 0.7111403346061707
+      },
+      "confidence": 0.7111403346061707
+    },
+    {
+      "sample_id": 328,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.02380525693297386,
+        "Stress": 0.9761946797370911
+      },
+      "confidence": 0.9761946797370911
+    },
+    {
+      "sample_id": 329,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.857342004776001,
+        "Stress": 0.14265793561935425
+      },
+      "confidence": 0.857342004776001
+    },
+    {
+      "sample_id": 330,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.12751233577728271,
+        "Stress": 0.8724877238273621
+      },
+      "confidence": 0.8724877238273621
+    },
+    {
+      "sample_id": 331,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5387529134750366,
+        "Stress": 0.461247056722641
+      },
+      "confidence": 0.5387529134750366
+    },
+    {
+      "sample_id": 332,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9995357990264893,
+        "Stress": 0.00046420731814578176
+      },
+      "confidence": 0.9995357990264893
+    },
+    {
+      "sample_id": 333,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9419543147087097,
+        "Stress": 0.05804572254419327
+      },
+      "confidence": 0.9419543147087097
+    },
+    {
+      "sample_id": 334,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.996431827545166,
+        "Stress": 0.0035681328736245632
+      },
+      "confidence": 0.996431827545166
+    },
+    {
+      "sample_id": 335,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.046017490327358246,
+        "Stress": 0.9539825320243835
+      },
+      "confidence": 0.9539825320243835
+    },
+    {
+      "sample_id": 336,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.02479688450694084,
+        "Stress": 0.9752030372619629
+      },
+      "confidence": 0.9752030372619629
+    },
+    {
+      "sample_id": 337,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.14207150042057037,
+        "Stress": 0.8579285144805908
+      },
+      "confidence": 0.8579285144805908
+    },
+    {
+      "sample_id": 338,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.4424501061439514,
+        "Stress": 0.5575498938560486
+      },
+      "confidence": 0.5575498938560486
+    },
+    {
+      "sample_id": 339,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.2811058461666107,
+        "Stress": 0.7188941836357117
+      },
+      "confidence": 0.7188941836357117
+    },
+    {
+      "sample_id": 340,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9984586238861084,
+        "Stress": 0.0015413255896419287
+      },
+      "confidence": 0.9984586238861084
+    },
+    {
+      "sample_id": 341,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9929002523422241,
+        "Stress": 0.007099816109985113
+      },
+      "confidence": 0.9929002523422241
+    },
+    {
+      "sample_id": 342,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.08789453655481339,
+        "Stress": 0.9121054410934448
+      },
+      "confidence": 0.9121054410934448
+    },
+    {
+      "sample_id": 343,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.02548762783408165,
+        "Stress": 0.9745123386383057
+      },
+      "confidence": 0.9745123386383057
+    },
+    {
+      "sample_id": 344,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.651669442653656,
+        "Stress": 0.3483305275440216
+      },
+      "confidence": 0.651669442653656
+    },
+    {
+      "sample_id": 345,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9991074204444885,
+        "Stress": 0.0008926074951887131
+      },
+      "confidence": 0.9991074204444885
+    },
+    {
+      "sample_id": 346,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.44367456436157227,
+        "Stress": 0.556325376033783
+      },
+      "confidence": 0.556325376033783
+    },
+    {
+      "sample_id": 347,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.32923424243927,
+        "Stress": 0.67076575756073
+      },
+      "confidence": 0.67076575756073
+    },
+    {
+      "sample_id": 348,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.7033563256263733,
+        "Stress": 0.2966437041759491
+      },
+      "confidence": 0.7033563256263733
+    },
+    {
+      "sample_id": 349,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.2295045107603073,
+        "Stress": 0.7704955339431763
+      },
+      "confidence": 0.7704955339431763
+    },
+    {
+      "sample_id": 350,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9841268658638,
+        "Stress": 0.015873076394200325
+      },
+      "confidence": 0.9841268658638
+    },
+    {
+      "sample_id": 351,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9988930821418762,
+        "Stress": 0.001106923446059227
+      },
+      "confidence": 0.9988930821418762
+    },
+    {
+      "sample_id": 352,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.4580877125263214,
+        "Stress": 0.5419122576713562
+      },
+      "confidence": 0.5419122576713562
+    },
+    {
+      "sample_id": 353,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.3845888674259186,
+        "Stress": 0.6154111623764038
+      },
+      "confidence": 0.6154111623764038
+    },
+    {
+      "sample_id": 354,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.03275049105286598,
+        "Stress": 0.9672495126724243
+      },
+      "confidence": 0.9672495126724243
+    },
+    {
+      "sample_id": 355,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.06784311681985855,
+        "Stress": 0.9321568608283997
+      },
+      "confidence": 0.9321568608283997
+    },
+    {
+      "sample_id": 356,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.3486601710319519,
+        "Stress": 0.6513398885726929
+      },
+      "confidence": 0.6513398885726929
+    },
+    {
+      "sample_id": 357,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.022181734442710876,
+        "Stress": 0.9778182506561279
+      },
+      "confidence": 0.9778182506561279
+    },
+    {
+      "sample_id": 358,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.009272726252675056,
+        "Stress": 0.9907273054122925
+      },
+      "confidence": 0.9907273054122925
+    },
+    {
+      "sample_id": 359,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.0961497575044632,
+        "Stress": 0.903850257396698
+      },
+      "confidence": 0.903850257396698
+    },
+    {
+      "sample_id": 360,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9401998519897461,
+        "Stress": 0.059800077229738235
+      },
+      "confidence": 0.9401998519897461
+    },
+    {
+      "sample_id": 361,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.6991210579872131,
+        "Stress": 0.30087897181510925
+      },
+      "confidence": 0.6991210579872131
+    },
+    {
+      "sample_id": 362,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.48957905173301697,
+        "Stress": 0.5104209184646606
+      },
+      "confidence": 0.5104209184646606
+    },
+    {
+      "sample_id": 363,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.999496579170227,
+        "Stress": 0.0005034221685491502
+      },
+      "confidence": 0.999496579170227
+    },
+    {
+      "sample_id": 364,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.044652607291936874,
+        "Stress": 0.9553473591804504
+      },
+      "confidence": 0.9553473591804504
+    },
+    {
+      "sample_id": 365,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9965740442276001,
+        "Stress": 0.0034260270185768604
+      },
+      "confidence": 0.9965740442276001
+    },
+    {
+      "sample_id": 366,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.6786530017852783,
+        "Stress": 0.3213469982147217
+      },
+      "confidence": 0.6786530017852783
+    },
+    {
+      "sample_id": 367,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.028638353571295738,
+        "Stress": 0.9713616371154785
+      },
+      "confidence": 0.9713616371154785
+    },
+    {
+      "sample_id": 368,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9990517497062683,
+        "Stress": 0.0009482390596531332
+      },
+      "confidence": 0.9990517497062683
+    },
+    {
+      "sample_id": 369,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9965205192565918,
+        "Stress": 0.00347950030118227
+      },
+      "confidence": 0.9965205192565918
+    },
+    {
+      "sample_id": 370,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.012688877061009407,
+        "Stress": 0.9873111248016357
+      },
+      "confidence": 0.9873111248016357
+    },
+    {
+      "sample_id": 371,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.20000144839286804,
+        "Stress": 0.7999985218048096
+      },
+      "confidence": 0.7999985218048096
+    },
+    {
+      "sample_id": 372,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.3655993640422821,
+        "Stress": 0.6344006657600403
+      },
+      "confidence": 0.6344006657600403
+    },
+    {
+      "sample_id": 373,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9982019662857056,
+        "Stress": 0.0017979599069803953
+      },
+      "confidence": 0.9982019662857056
+    },
+    {
+      "sample_id": 374,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.19425179064273834,
+        "Stress": 0.8057482242584229
+      },
+      "confidence": 0.8057482242584229
+    },
+    {
+      "sample_id": 375,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.3630836606025696,
+        "Stress": 0.6369162797927856
+      },
+      "confidence": 0.6369162797927856
+    },
+    {
+      "sample_id": 376,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.018488360568881035,
+        "Stress": 0.981511652469635
+      },
+      "confidence": 0.981511652469635
+    },
+    {
+      "sample_id": 377,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.02205060049891472,
+        "Stress": 0.9779493808746338
+      },
+      "confidence": 0.9779493808746338
+    },
+    {
+      "sample_id": 378,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.8330672979354858,
+        "Stress": 0.16693270206451416
+      },
+      "confidence": 0.8330672979354858
+    },
+    {
+      "sample_id": 379,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.01916811242699623,
+        "Stress": 0.9808319211006165
+      },
+      "confidence": 0.9808319211006165
+    },
+    {
+      "sample_id": 380,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5650798678398132,
+        "Stress": 0.43492022156715393
+      },
+      "confidence": 0.5650798678398132
+    },
+    {
+      "sample_id": 381,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5559263825416565,
+        "Stress": 0.4440735876560211
+      },
+      "confidence": 0.5559263825416565
+    },
+    {
+      "sample_id": 382,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9289724230766296,
+        "Stress": 0.07102762907743454
+      },
+      "confidence": 0.9289724230766296
+    },
+    {
+      "sample_id": 383,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9672737121582031,
+        "Stress": 0.03272628411650658
+      },
+      "confidence": 0.9672737121582031
+    },
+    {
+      "sample_id": 384,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.8130560517311096,
+        "Stress": 0.18694399297237396
+      },
+      "confidence": 0.8130560517311096
+    },
+    {
+      "sample_id": 385,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9436618089675903,
+        "Stress": 0.056338194757699966
+      },
+      "confidence": 0.9436618089675903
+    },
+    {
+      "sample_id": 386,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.024721411988139153,
+        "Stress": 0.9752785563468933
+      },
+      "confidence": 0.9752785563468933
+    },
+    {
+      "sample_id": 387,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9984435439109802,
+        "Stress": 0.0015564218629151583
+      },
+      "confidence": 0.9984435439109802
+    },
+    {
+      "sample_id": 388,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.05322350189089775,
+        "Stress": 0.9467764496803284
+      },
+      "confidence": 0.9467764496803284
+    },
+    {
+      "sample_id": 389,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.4411630630493164,
+        "Stress": 0.5588369369506836
+      },
+      "confidence": 0.5588369369506836
+    },
+    {
+      "sample_id": 390,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9990484118461609,
+        "Stress": 0.0009516231366433203
+      },
+      "confidence": 0.9990484118461609
+    },
+    {
+      "sample_id": 391,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.17306317389011383,
+        "Stress": 0.8269367814064026
+      },
+      "confidence": 0.8269367814064026
+    },
+    {
+      "sample_id": 392,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9996057152748108,
+        "Stress": 0.00039425978320650756
+      },
+      "confidence": 0.9996057152748108
+    },
+    {
+      "sample_id": 393,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.051887113600969315,
+        "Stress": 0.9481129050254822
+      },
+      "confidence": 0.9481129050254822
+    },
+    {
+      "sample_id": 394,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9831581115722656,
+        "Stress": 0.01684192195534706
+      },
+      "confidence": 0.9831581115722656
+    },
+    {
+      "sample_id": 395,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.06922706216573715,
+        "Stress": 0.9307729601860046
+      },
+      "confidence": 0.9307729601860046
+    },
+    {
+      "sample_id": 396,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.16924163699150085,
+        "Stress": 0.8307583928108215
+      },
+      "confidence": 0.8307583928108215
+    },
+    {
+      "sample_id": 397,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.008698801510035992,
+        "Stress": 0.9913012385368347
+      },
+      "confidence": 0.9913012385368347
+    },
+    {
+      "sample_id": 398,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.8817199468612671,
+        "Stress": 0.11828004568815231
+      },
+      "confidence": 0.8817199468612671
+    },
+    {
+      "sample_id": 399,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.10684798657894135,
+        "Stress": 0.8931520581245422
+      },
+      "confidence": 0.8931520581245422
+    },
+    {
+      "sample_id": 400,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.0193198099732399,
+        "Stress": 0.9806802272796631
+      },
+      "confidence": 0.9806802272796631
+    },
+    {
+      "sample_id": 401,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5788241028785706,
+        "Stress": 0.42117586731910706
+      },
+      "confidence": 0.5788241028785706
+    },
+    {
+      "sample_id": 402,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.750697910785675,
+        "Stress": 0.24930205941200256
+      },
+      "confidence": 0.750697910785675
+    },
+    {
+      "sample_id": 403,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9951049089431763,
+        "Stress": 0.004895049147307873
+      },
+      "confidence": 0.9951049089431763
+    },
+    {
+      "sample_id": 404,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.33746039867401123,
+        "Stress": 0.6625396609306335
+      },
+      "confidence": 0.6625396609306335
+    },
+    {
+      "sample_id": 405,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.02129707671701908,
+        "Stress": 0.978702962398529
+      },
+      "confidence": 0.978702962398529
+    },
+    {
+      "sample_id": 406,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.6803109645843506,
+        "Stress": 0.31968897581100464
+      },
+      "confidence": 0.6803109645843506
+    },
+    {
+      "sample_id": 407,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.009376929141581059,
+        "Stress": 0.9906230568885803
+      },
+      "confidence": 0.9906230568885803
+    },
+    {
+      "sample_id": 408,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.999099850654602,
+        "Stress": 0.0009001923608593643
+      },
+      "confidence": 0.999099850654602
+    },
+    {
+      "sample_id": 409,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.008904235437512398,
+        "Stress": 0.991095781326294
+      },
+      "confidence": 0.991095781326294
+    },
+    {
+      "sample_id": 410,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.8272697329521179,
+        "Stress": 0.1727301925420761
+      },
+      "confidence": 0.8272697329521179
+    },
+    {
+      "sample_id": 411,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9636902809143066,
+        "Stress": 0.036309730261564255
+      },
+      "confidence": 0.9636902809143066
+    },
+    {
+      "sample_id": 412,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9717988967895508,
+        "Stress": 0.02820107713341713
+      },
+      "confidence": 0.9717988967895508
+    },
+    {
+      "sample_id": 413,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.7636674046516418,
+        "Stress": 0.23633258044719696
+      },
+      "confidence": 0.7636674046516418
+    },
+    {
+      "sample_id": 414,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.6278207302093506,
+        "Stress": 0.37217921018600464
+      },
+      "confidence": 0.6278207302093506
+    },
+    {
+      "sample_id": 415,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9966394901275635,
+        "Stress": 0.003360488684847951
+      },
+      "confidence": 0.9966394901275635
+    },
+    {
+      "sample_id": 416,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.4835345447063446,
+        "Stress": 0.5164654850959778
+      },
+      "confidence": 0.5164654850959778
+    },
+    {
+      "sample_id": 417,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.7489919066429138,
+        "Stress": 0.25100812315940857
+      },
+      "confidence": 0.7489919066429138
+    },
+    {
+      "sample_id": 418,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.34433743357658386,
+        "Stress": 0.6556625962257385
+      },
+      "confidence": 0.6556625962257385
+    },
+    {
+      "sample_id": 419,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.0181391853839159,
+        "Stress": 0.9818607568740845
+      },
+      "confidence": 0.9818607568740845
+    },
+    {
+      "sample_id": 420,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.988587498664856,
+        "Stress": 0.011412511579692364
+      },
+      "confidence": 0.988587498664856
+    },
+    {
+      "sample_id": 421,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.012886928394436836,
+        "Stress": 0.9871130585670471
+      },
+      "confidence": 0.9871130585670471
+    },
+    {
+      "sample_id": 422,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.08038568496704102,
+        "Stress": 0.919614315032959
+      },
+      "confidence": 0.919614315032959
+    },
+    {
+      "sample_id": 423,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.42016205191612244,
+        "Stress": 0.5798379182815552
+      },
+      "confidence": 0.5798379182815552
+    },
+    {
+      "sample_id": 424,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.4938524067401886,
+        "Stress": 0.506147563457489
+      },
+      "confidence": 0.506147563457489
+    },
+    {
+      "sample_id": 425,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9910049438476562,
+        "Stress": 0.008995077572762966
+      },
+      "confidence": 0.9910049438476562
+    },
+    {
+      "sample_id": 426,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9953892230987549,
+        "Stress": 0.004610749427229166
+      },
+      "confidence": 0.9953892230987549
+    },
+    {
+      "sample_id": 427,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9173333644866943,
+        "Stress": 0.08266659826040268
+      },
+      "confidence": 0.9173333644866943
+    },
+    {
+      "sample_id": 428,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5612058639526367,
+        "Stress": 0.4387941062450409
+      },
+      "confidence": 0.5612058639526367
+    },
+    {
+      "sample_id": 429,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9990288019180298,
+        "Stress": 0.0009712341707199812
+      },
+      "confidence": 0.9990288019180298
+    },
+    {
+      "sample_id": 430,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.6479513645172119,
+        "Stress": 0.3520486056804657
+      },
+      "confidence": 0.6479513645172119
+    },
+    {
+      "sample_id": 431,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.03047221153974533,
+        "Stress": 0.9695277214050293
+      },
+      "confidence": 0.9695277214050293
+    },
+    {
+      "sample_id": 432,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9476585388183594,
+        "Stress": 0.05234142392873764
+      },
+      "confidence": 0.9476585388183594
+    },
+    {
+      "sample_id": 433,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.6826590895652771,
+        "Stress": 0.3173408508300781
+      },
+      "confidence": 0.6826590895652771
+    },
+    {
+      "sample_id": 434,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.028492743149399757,
+        "Stress": 0.9715073108673096
+      },
+      "confidence": 0.9715073108673096
+    },
+    {
+      "sample_id": 435,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.006279568653553724,
+        "Stress": 0.9937204122543335
+      },
+      "confidence": 0.9937204122543335
+    },
+    {
+      "sample_id": 436,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9978678226470947,
+        "Stress": 0.0021322027314454317
+      },
+      "confidence": 0.9978678226470947
+    },
+    {
+      "sample_id": 437,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.26283931732177734,
+        "Stress": 0.7371606230735779
+      },
+      "confidence": 0.7371606230735779
+    },
+    {
+      "sample_id": 438,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.1082649752497673,
+        "Stress": 0.8917349576950073
+      },
+      "confidence": 0.8917349576950073
+    },
+    {
+      "sample_id": 439,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9994725584983826,
+        "Stress": 0.0005275189178064466
+      },
+      "confidence": 0.9994725584983826
+    },
+    {
+      "sample_id": 440,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9986646175384521,
+        "Stress": 0.0013353957328945398
+      },
+      "confidence": 0.9986646175384521
+    },
+    {
+      "sample_id": 441,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.022429926320910454,
+        "Stress": 0.9775700569152832
+      },
+      "confidence": 0.9775700569152832
+    },
+    {
+      "sample_id": 442,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.11506275832653046,
+        "Stress": 0.8849372863769531
+      },
+      "confidence": 0.8849372863769531
+    },
+    {
+      "sample_id": 443,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.8558531403541565,
+        "Stress": 0.1441468596458435
+      },
+      "confidence": 0.8558531403541565
+    },
+    {
+      "sample_id": 444,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9502032399177551,
+        "Stress": 0.04979672655463219
+      },
+      "confidence": 0.9502032399177551
+    },
+    {
+      "sample_id": 445,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9957044720649719,
+        "Stress": 0.004295511171221733
+      },
+      "confidence": 0.9957044720649719
+    },
+    {
+      "sample_id": 446,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.4071034789085388,
+        "Stress": 0.5928965210914612
+      },
+      "confidence": 0.5928965210914612
+    },
+    {
+      "sample_id": 447,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.296700119972229,
+        "Stress": 0.703299880027771
+      },
+      "confidence": 0.703299880027771
+    },
+    {
+      "sample_id": 448,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9984039664268494,
+        "Stress": 0.0015960878226906061
+      },
+      "confidence": 0.9984039664268494
+    },
+    {
+      "sample_id": 449,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9985455274581909,
+        "Stress": 0.0014544755686074495
+      },
+      "confidence": 0.9985455274581909
+    },
+    {
+      "sample_id": 450,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5882232189178467,
+        "Stress": 0.4117768406867981
+      },
+      "confidence": 0.5882232189178467
+    },
+    {
+      "sample_id": 451,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9972885847091675,
+        "Stress": 0.0027114050462841988
+      },
+      "confidence": 0.9972885847091675
+    },
+    {
+      "sample_id": 452,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9903666973114014,
+        "Stress": 0.009633343666791916
+      },
+      "confidence": 0.9903666973114014
+    },
+    {
+      "sample_id": 453,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9991992115974426,
+        "Stress": 0.0008008147124201059
+      },
+      "confidence": 0.9991992115974426
+    },
+    {
+      "sample_id": 454,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.03741224482655525,
+        "Stress": 0.9625877737998962
+      },
+      "confidence": 0.9625877737998962
+    },
+    {
+      "sample_id": 455,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9817906618118286,
+        "Stress": 0.018209269270300865
+      },
+      "confidence": 0.9817906618118286
+    },
+    {
+      "sample_id": 456,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.0073669482953846455,
+        "Stress": 0.992633044719696
+      },
+      "confidence": 0.992633044719696
+    },
+    {
+      "sample_id": 457,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.4288133382797241,
+        "Stress": 0.5711866617202759
+      },
+      "confidence": 0.5711866617202759
+    },
+    {
+      "sample_id": 458,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9991236329078674,
+        "Stress": 0.0008763393852859735
+      },
+      "confidence": 0.9991236329078674
+    },
+    {
+      "sample_id": 459,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9675893783569336,
+        "Stress": 0.032410599291324615
+      },
+      "confidence": 0.9675893783569336
+    },
+    {
+      "sample_id": 460,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9935636520385742,
+        "Stress": 0.006436336785554886
+      },
+      "confidence": 0.9935636520385742
+    },
+    {
+      "sample_id": 461,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.923538863658905,
+        "Stress": 0.07646115124225616
+      },
+      "confidence": 0.923538863658905
+    },
+    {
+      "sample_id": 462,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5547247529029846,
+        "Stress": 0.4452752470970154
+      },
+      "confidence": 0.5547247529029846
+    },
+    {
+      "sample_id": 463,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.035010501742362976,
+        "Stress": 0.9649894833564758
+      },
+      "confidence": 0.9649894833564758
+    },
+    {
+      "sample_id": 464,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.16705216467380524,
+        "Stress": 0.832947850227356
+      },
+      "confidence": 0.832947850227356
+    },
+    {
+      "sample_id": 465,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.39677274227142334,
+        "Stress": 0.6032271981239319
+      },
+      "confidence": 0.6032271981239319
+    },
+    {
+      "sample_id": 466,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.17450930178165436,
+        "Stress": 0.8254906535148621
+      },
+      "confidence": 0.8254906535148621
+    },
+    {
+      "sample_id": 467,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9993521571159363,
+        "Stress": 0.0006478089489974082
+      },
+      "confidence": 0.9993521571159363
+    },
+    {
+      "sample_id": 468,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.062427837401628494,
+        "Stress": 0.9375721216201782
+      },
+      "confidence": 0.9375721216201782
+    },
+    {
+      "sample_id": 469,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.4464811086654663,
+        "Stress": 0.5535188317298889
+      },
+      "confidence": 0.5535188317298889
+    },
+    {
+      "sample_id": 470,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9993534684181213,
+        "Stress": 0.0006464804755523801
+      },
+      "confidence": 0.9993534684181213
+    },
+    {
+      "sample_id": 471,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9992823004722595,
+        "Stress": 0.0007177376537583768
+      },
+      "confidence": 0.9992823004722595
+    },
+    {
+      "sample_id": 472,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.40266183018684387,
+        "Stress": 0.5973381400108337
+      },
+      "confidence": 0.5973381400108337
+    },
+    {
+      "sample_id": 473,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.998576283454895,
+        "Stress": 0.001423712819814682
+      },
+      "confidence": 0.998576283454895
+    },
+    {
+      "sample_id": 474,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9231119155883789,
+        "Stress": 0.07688810676336288
+      },
+      "confidence": 0.9231119155883789
+    },
+    {
+      "sample_id": 475,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.6517312526702881,
+        "Stress": 0.3482687473297119
+      },
+      "confidence": 0.6517312526702881
+    },
+    {
+      "sample_id": 476,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.999024510383606,
+        "Stress": 0.0009755466016940773
+      },
+      "confidence": 0.999024510383606
+    },
+    {
+      "sample_id": 477,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.03939557448029518,
+        "Stress": 0.9606044292449951
+      },
+      "confidence": 0.9606044292449951
+    },
+    {
+      "sample_id": 478,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9987661838531494,
+        "Stress": 0.001233849674463272
+      },
+      "confidence": 0.9987661838531494
+    },
+    {
+      "sample_id": 479,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9992086291313171,
+        "Stress": 0.0007913837325759232
+      },
+      "confidence": 0.9992086291313171
+    },
+    {
+      "sample_id": 480,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.009471453726291656,
+        "Stress": 0.9905285239219666
+      },
+      "confidence": 0.9905285239219666
+    },
+    {
+      "sample_id": 481,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9894281029701233,
+        "Stress": 0.010571939870715141
+      },
+      "confidence": 0.9894281029701233
+    },
+    {
+      "sample_id": 482,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9988542795181274,
+        "Stress": 0.0011457639047876
+      },
+      "confidence": 0.9988542795181274
+    },
+    {
+      "sample_id": 483,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.995741605758667,
+        "Stress": 0.004258459899574518
+      },
+      "confidence": 0.995741605758667
+    },
+    {
+      "sample_id": 484,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.014425740577280521,
+        "Stress": 0.9855742454528809
+      },
+      "confidence": 0.9855742454528809
+    },
+    {
+      "sample_id": 485,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9923416376113892,
+        "Stress": 0.007658435497432947
+      },
+      "confidence": 0.9923416376113892
+    },
+    {
+      "sample_id": 486,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.36224475502967834,
+        "Stress": 0.637755274772644
+      },
+      "confidence": 0.637755274772644
+    },
+    {
+      "sample_id": 487,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.6689596176147461,
+        "Stress": 0.33104032278060913
+      },
+      "confidence": 0.6689596176147461
+    },
+    {
+      "sample_id": 488,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.20595650374889374,
+        "Stress": 0.7940434813499451
+      },
+      "confidence": 0.7940434813499451
+    },
+    {
+      "sample_id": 489,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5292827486991882,
+        "Stress": 0.4707172214984894
+      },
+      "confidence": 0.5292827486991882
+    },
+    {
+      "sample_id": 490,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.1592702865600586,
+        "Stress": 0.8407297134399414
+      },
+      "confidence": 0.8407297134399414
+    },
+    {
+      "sample_id": 491,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9614241123199463,
+        "Stress": 0.03857588395476341
+      },
+      "confidence": 0.9614241123199463
+    },
+    {
+      "sample_id": 492,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.5299121737480164,
+        "Stress": 0.47008785605430603
+      },
+      "confidence": 0.5299121737480164
+    },
+    {
+      "sample_id": 493,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.2259289175271988,
+        "Stress": 0.7740710377693176
+      },
+      "confidence": 0.7740710377693176
+    },
+    {
+      "sample_id": 494,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.8951132297515869,
+        "Stress": 0.10488675534725189
+      },
+      "confidence": 0.8951132297515869
+    },
+    {
+      "sample_id": 495,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.013547178357839584,
+        "Stress": 0.9864527583122253
+      },
+      "confidence": 0.9864527583122253
+    },
+    {
+      "sample_id": 496,
+      "predicted_label": 1,
+      "emotion": "Stress",
+      "probabilities": {
+        "Neutral": 0.44211316108703613,
+        "Stress": 0.5578868389129639
+      },
+      "confidence": 0.5578868389129639
+    },
+    {
+      "sample_id": 497,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9991130232810974,
+        "Stress": 0.0008869610610418022
+      },
+      "confidence": 0.9991130232810974
+    },
+    {
+      "sample_id": 498,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.985714316368103,
+        "Stress": 0.01428576186299324
+      },
+      "confidence": 0.985714316368103
+    },
+    {
+      "sample_id": 499,
+      "predicted_label": 0,
+      "emotion": "Neutral",
+      "probabilities": {
+        "Neutral": 0.9926263689994812,
+        "Stress": 0.007373621687293053
+      },
+      "confidence": 0.9926263689994812
+    }
+  ],
+  "summary": {
+    "samples_analyzed": 500,
+    "dominant_emotion": "Neutral",
+    "dominant_confidence": 87.8,
+    "distribution": {
+      "Stress": 214,
+      "Neutral": 286
+    },
+    "stress_ratio": 0.428
+  },
+  "model_info": {
+    "in_channels": 7,
+    "num_classes": 2,
+    "checkpoint": "models/emotional_CNN_LSTM_Attn_best.pth"
+  }
+}
